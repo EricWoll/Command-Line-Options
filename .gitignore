@@ -1,4 +1,6 @@
 venv/
 dist/
 zzz-Notes-For-Next-Implementing.txt
-main.py
+main.py__pycache__/
+*.py[cod]
+.pytest_cache/

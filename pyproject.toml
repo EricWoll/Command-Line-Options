@@ -4,14 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cmdOptions"
-version = "0.0.5"
+version = "1.0.0"
 authors = [
   { name="SteelHeart696", email="steelheart696@gmail.com" },
 ]
-description = "A package making it easier to create small command-line option pickers"
+description = "Keyboard-driven, styleable command-line menus"
 readme = "README.md"
 keywords = ["command-line", "command line", "simple", "options"]
-requires-python = ">=3.7"
+requires-python = ">=3.8"
 license = {text = "MIT"}
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -22,3 +22,5 @@ classifiers = [
 [project.urls]
 "Homepage" = "https://github.com/EricWoll/Command-Line-Options"
 "Bug Tracker" = "https://github.com/EricWoll/Command-Line-Options/issues"
+[project.optional-dependencies]
+images = ["Pillow"]
